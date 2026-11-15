@@ -129,7 +129,8 @@ We are actively looking for self-motivated **PhD Students, Postdoctoral Research
 
 
 # 🎖 Honors and Awards
-- Best Paper Award, The 2025 International Conference on Machine Intelligence and Nature-inspireD Computing, Nov 2025
+- Best Poster Award, The 2026 International Conference on Machine Intelligence and Nature-inspired Computing, Nov 2026
+- Best Paper Award, The 2025 International Conference on Machine Intelligence and Nature-inspired Computing, Nov 2025
 - First Prize, IEEE CIS FLAME Technical Challenge 2024, Dec 2024 ([Link](https://www.polyu.edu.hk/dsai/news-and-events/news/2025/20250113-ieee/))
 - Top Performance Award, ACM Multimedia 2022 Social Media Prediction (SMP) Challenge, Dec 2022 ([Link](https://smp-challenge.com/2022/leaderboard.html))
 - CAST 2022 Annual Science and Technology Journal Bilingual Dissemination Project (中国科协2022年度科技期刊双语传播工程), China Association for Science and Technology, Dec 2022 ([Link](https://note.kxsz.net/share/30700637-16cd-403e-af2b-765752594800))
