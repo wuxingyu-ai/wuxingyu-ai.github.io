@@ -62,7 +62,7 @@ We are actively looking for self-motivated **PhD Students, Postdoctoral Research
 1. **Xingyu Wu**, Haiyun Qiu, Kay Chen Tan. Knowledge-Capability Co-Evolution for Industrial Agents. Science China Information Sciences, vol X (x), pp. xxxx-xxxx, 2027.
 2. Yihan Ye, Jian Yao, **Xingyu Wu**, Kay Chen Tan. TabPFN as an In-Context Surrogate for Evolutionary Optimization: When and Where It Helps. IEEE Computational Intelligence Letters, vol X (x), pp. xxxx-xxxx, 2027.
 3. Jian Yao, Zhiyao Zhang, Yichen Li, **Xingyu Wu** *, Kay Chen Tan *. Algorithm Modelization: Transforming Optimization Algorithms into Evolvable Intelligence. IEEE Computational Intelligence Magazine, vol X (x), pp. xxxx-xxxx, 2027.
-4. Zhaolong Ling, Bowen Liu, **Xingyu Wu** *, Xinran Wu, Peng Zhou, Debo Cheng, Yanming Chen, Kui Yu. A Meta-Feature Benchmark Dataset for Causal Discovery Algorithm Selection. Automated Software Engineering, vol X (x), pp. xxxx-xxxx, 2027.
+4. Zhaolong Ling, Bowen Liu, **Xingyu Wu** *, Xinran Wu, Peng Zhou, Debo Cheng, Yanming Chen, Kui Yu. A Meta-Feature Benchmark Dataset for Causal Discovery Algorithm Selection. Automated Software Engineering, vol 34 (8), pp. 1-21, 2027.
 5. **Xingyu Wu**, Kui Yu, Jibin Wu, Kay Chen Tan. Reassessing the Role of LLMs in Causal Discovery: Critical Analysis, Benchmark Evaluation, and Exploratory Framework. Pattern Recognition, vol 182 (2), art 114825, 2027.
 6. Zhiyao Zhang, **Xingyu Wu** *, Kay Chen Tan. Evolution of Surrogates: Towards Autonomous Surrogate Discovery via Multi-Space Co-Evolution. The 2026 International Conference on Machine Intelligence and Nature-inspireD Computing (MIND'26, Poster), November 13 - 15, 2026, Chongqing, China. (**Best Poster Award**)
 7. Jiangeng Chang, **Xingyu Wu** *, Kay Chen Tan, Mengling Feng. A Systematic Survey of Large Language Model Routing. The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP'26), October 24 - 29, 2026, Budapest, Hungary.
@@ -208,6 +208,7 @@ We are actively looking for self-motivated **PhD Students, Postdoctoral Research
 - IEEE Transactions on Cognitive and Developmental Systems (TCDS, IEEE)
 - IEEE Transactions on Services Computing (TSC, IEEE)
 - IEEE Transactions on Circuits and Systems for Video Technology (TCSVT, IEEE)
+- IEEE Transactions on Multimedia (TMM, IEEE)
 - IEEE Transactions on Network Science and Engineering (TNSE, IEEE)
 - IEEE Transactions on Automation Science and Engineering (TASE, IEEE)
 - IEEE Journal on Selected Areas in Communications (JSAC, IEEE)
@@ -248,6 +249,7 @@ We are actively looking for self-motivated **PhD Students, Postdoctoral Research
 - ARRAY (ARRAY, Elsevier)
 - SoftwareX (SOFTX, Elsevier)
 - Measurement (MEAS, Elsevier)
+- Patterns (PATTERNS, Elsevier)
 - Evolutionary Computation (ECJ, MIT Press Journals)
 - World Wide Web (WWW, Springer)
 - The Journal of Supercomputing (TJSC, Springer)
