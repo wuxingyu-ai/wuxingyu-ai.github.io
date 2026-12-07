@@ -253,6 +253,7 @@ We are actively looking for self-motivated **PhD Students, Postdoctoral Research
 - Patterns (PATTERNS, Elsevier)
 - Evolutionary Computation (ECJ, MIT Press Journals)
 - World Wide Web (WWW, Springer)
+- Data Mining and Knowledge Discovery (DMKD, Springer)
 - The Journal of Supercomputing (TJSC, Springer)
 - Scientific Reports (Sci. Rep., Springer)
 - Soft Computing (SOCO, Springer)
