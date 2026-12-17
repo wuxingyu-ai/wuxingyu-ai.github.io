@@ -60,7 +60,7 @@ We are actively looking for self-motivated **PhD Students, Postdoctoral Research
 
 # 📝 Publications 
 1. **Xingyu Wu**, Haiyun Qiu, Kay Chen Tan. Knowledge-Capability Co-Evolution for Industrial Agents. Science China Information Sciences, vol X (x), pp. xxxx-xxxx, 2027.
-2. Ruoxin Peng, Haiyun Qiu, **Xingyu Wu** *, Xun Zhou, Ping Guo, Liang Feng, KC Tan. HeteroWeave: Variable-Cardinality Block Composition in Pretrained Model Reassembly, The 15th International Conference on Learning Representations, April 26 - 30, 2027, San Francisco, USA.
+2. Ruoxin Peng, Haiyun Qiu, **Xingyu Wu** *, Xun Zhou, Ping Guo, Liang Feng, Kay Chen Tan. HeteroWeave: Variable-Cardinality Block Composition in Pretrained Model Reassembly, The 15th International Conference on Learning Representations, April 26 - 30, 2027, San Francisco, USA.
 3. Zhiyao Zhang, Yichen Li, **Xingyu Wu** *, Liang Feng, Kay Chen Tan. Online Automated Algorithm Design with Large Language models, The 15th International Conference on Learning Representations, April 26 - 30, 2027, San Francisco, USA.
 4. Jian Yao, Songheng Li, Heng Cao, Hao Wang, Zhiyao Zhang, **Xingyu Wu** *, Kay Chen Tan. Task Vectors in the Loop: Online Geometric Coordination for Multi-Task RL for LLM, The 15th International Conference on Learning Representations, April 26 - 30, 2027, San Francisco, USA.
 5. Yuhan Wang, Chaoda Peng, **Xingyu Wu** *, Shenghao Wu *, Zhi-Hui Zhan. How to Guide LLM Generation: Dual-Surrogate Guided Search for Automated Heuristic Design, The 41st AAAI Conference on Artificial Intelligence, February 16 - 23, 2027, Montréal, Canada.
